@@ -44,8 +44,18 @@ flowchart LR
 
 ## Capturas de tela
 
-(adicionar: desktop, celular e tema escuro)
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/e174e963-0c88-45c1-a042-b2fe059dd829" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/6d759877-0aa3-47a1-87d5-92fdceeaf3f9" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/f336892f-72bd-40eb-b996-f5badf97468c" />
+
 
 ## Commits
 
-(colar a saída de `git log --oneline`)
+(HEAD -> main, origin/main, origin/HEAD) docs: adiciona README com decisões técnicas e resposta do RF7
+feat: painel de atividade com event bus (Observer) e useEffect com cleanup
+feat: formulário de reserva com input controlado e validação de e-mail
+feat: filtro por gênero com estado elevado e empréstimos com contador
+feat: grade responsiva de livros com header e footer
+feat: adiciona componentes Button, Input e Card no estilo shadcn/ui
+feat: adiciona catálogo de livros e gêneros em módulo separado
+chore: cria projeto com Vite, React 18 e Tailwind v4
